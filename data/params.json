@@ -5,14 +5,14 @@
   "s/klac",
   "s/tmus",
   "s/ma",
-  "s/nxpi",
+  "s/sndk",
   "s/tt",
   "s/pgr",
   "s/tjx",
   "s/pg"
  ],
  "cmp": 1,
- "v": 29,
+ "v": 30,
  "extra": {
   "s/anet": {
    "ticker": "ANET",
@@ -184,6 +184,14 @@
    "devise": "USD",
    "secteur": "Matériaux",
    "metier": "Granulats (gravier, pierre concassée) pour routes et bâtiments"
+  },
+  "s/sndk": {
+   "ticker": "SNDK",
+   "nom": "SanDisk",
+   "pays": "États-Unis",
+   "devise": "USD",
+   "secteur": "Technologie",
+   "metier": "Mémoire flash (SSD, cartes mémoire) pour data centers, PC et téléphones"
   }
  },
  "tx": [
@@ -261,13 +269,13 @@
    "date": "2026-12-18",
    "heure": "",
    "sens": "achat",
-   "cle": "s/nxpi",
-   "ticker": "NXPI",
-   "nom": "NXP Semiconductors",
+   "cle": "s/sndk",
+   "ticker": "SNDK",
+   "nom": "SanDisk",
    "quantite": 1,
-   "prix": 273.59,
+   "prix": 92.32,
    "devise": "USD",
-   "montant_eur": 255.6,
+   "montant_eur": 86.25,
    "frais_eur": 0,
    "conseil": true
   },
