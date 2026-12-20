@@ -7,12 +7,12 @@
   "s/ma",
   "s/sndk",
   "s/tt",
-  "s/pgr",
+  "s/wm",
   "s/tjx",
   "s/pg"
  ],
  "cmp": 1,
- "v": 30,
+ "v": 31,
  "extra": {
   "s/anet": {
    "ticker": "ANET",
@@ -192,6 +192,14 @@
    "devise": "USD",
    "secteur": "Technologie",
    "metier": "Mémoire flash (SSD, cartes mémoire) pour data centers, PC et téléphones"
+  },
+  "s/wm": {
+   "ticker": "WM",
+   "nom": "Waste Management",
+   "pays": "États-Unis",
+   "devise": "USD",
+   "secteur": "Industrie",
+   "metier": "Collecte et traitement des déchets, décharges (n° 1 américain)"
   }
  },
  "tx": [
@@ -297,13 +305,13 @@
    "date": "2026-12-18",
    "heure": "",
    "sens": "achat",
-   "cle": "s/pgr",
-   "ticker": "PGR",
-   "nom": "Progressive",
+   "cle": "s/wm",
+   "ticker": "WM",
+   "nom": "Waste Management",
    "quantite": 1,
-   "prix": 226.08,
+   "prix": 236.37,
    "devise": "USD",
-   "montant_eur": 211.21,
+   "montant_eur": 220.82,
    "frais_eur": 0,
    "conseil": true
   },
