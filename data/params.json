@@ -6,13 +6,12 @@
   "s/tmus",
   "s/ma",
   "s/sndk",
-  "s/tt",
   "s/wm",
   "s/tjx",
   "s/pg"
  ],
  "cmp": 1,
- "v": 31,
+ "v": 32,
  "extra": {
   "s/anet": {
    "ticker": "ANET",
@@ -284,20 +283,6 @@
    "prix": 92.32,
    "devise": "USD",
    "montant_eur": 86.25,
-   "frais_eur": 0,
-   "conseil": true
-  },
-  {
-   "date": "2026-12-18",
-   "heure": "",
-   "sens": "achat",
-   "cle": "s/tt",
-   "ticker": "TT",
-   "nom": "Trane Technologies",
-   "quantite": 1,
-   "prix": 396.3,
-   "devise": "USD",
-   "montant_eur": 370.24,
    "frais_eur": 0,
    "conseil": true
   },
