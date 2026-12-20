@@ -7,11 +7,10 @@
   "s/ma",
   "s/sndk",
   "s/wm",
-  "s/tjx",
   "s/pg"
  ],
  "cmp": 1,
- "v": 32,
+ "v": 33,
  "extra": {
   "s/anet": {
    "ticker": "ANET",
@@ -297,20 +296,6 @@
    "prix": 236.37,
    "devise": "USD",
    "montant_eur": 220.82,
-   "frais_eur": 0,
-   "conseil": true
-  },
-  {
-   "date": "2026-12-18",
-   "heure": "",
-   "sens": "achat",
-   "cle": "s/tjx",
-   "ticker": "TJX",
-   "nom": "TJX",
-   "quantite": 1,
-   "prix": 140.01,
-   "devise": "USD",
-   "montant_eur": 130.8,
    "frais_eur": 0,
    "conseil": true
   },
