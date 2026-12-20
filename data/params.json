@@ -7,10 +7,11 @@
   "s/ma",
   "s/sndk",
   "s/wm",
-  "s/pg"
+  "s/pg",
+  "s/ci"
  ],
  "cmp": 1,
- "v": 33,
+ "v": 34,
  "extra": {
   "s/anet": {
    "ticker": "ANET",
@@ -198,6 +199,14 @@
    "devise": "USD",
    "secteur": "Industrie",
    "metier": "Collecte et traitement des déchets, décharges (n° 1 américain)"
+  },
+  "s/ci": {
+   "ticker": "CI",
+   "nom": "Cigna",
+   "pays": "États-Unis",
+   "devise": "USD",
+   "secteur": "Santé",
+   "metier": "Assurance santé et gestion des remboursements de médicaments (Express Scripts)"
   }
  },
  "tx": [
@@ -310,6 +319,20 @@
    "prix": 174.28,
    "devise": "USD",
    "montant_eur": 162.82,
+   "frais_eur": 0,
+   "conseil": true
+  },
+  {
+   "date": "2026-12-18",
+   "heure": "",
+   "sens": "achat",
+   "cle": "s/ci",
+   "ticker": "CI",
+   "nom": "Cigna",
+   "quantite": 1,
+   "prix": 254.72,
+   "devise": "USD",
+   "montant_eur": 237.97,
    "frais_eur": 0,
    "conseil": true
   }
